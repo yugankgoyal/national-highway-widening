@@ -1,7 +1,6 @@
-# More Lanes, Same Towns — replication package
+# The Effects of Highway Widening in India - Replication and Datasets
 
-Reproduces the tables and Figures 3, 4 and A1–A3 of the paper.
-
+Reproduces the analysis and results of the paper.
 ## Run
 
 ```
@@ -10,7 +9,7 @@ Rscript run_all.R
 
 Run from this folder. Results go to `output/`: tables as CSV files in `output/tables/`, figures as PDFs in `output/figures/`. Each script saves its progress and resumes where it stopped if interrupted.
 
-Tested with R 4.5.1 and data.table 1.18.6.1, did 2.5.1, HonestDiD 0.2.8, fixest 0.14.2, didimputation 0.5.1, glmnet 5.2, ggplot2 4.0.2, jsonlite 2.0.0, R.utils 2.13.0. Needs about 16 GB of memory. A full run takes about a day on one machine; most of it is the 93 estimates in `1_cs.R` and the 100 placebo estimates in `2_placebo.R`. Bootstrap standard errors use fixed seeds, so they can differ from the paper in the third significant digit.
+Tested with R 4.5.1 and data.table 1.18.6.1, did 2.5.1, HonestDiD 0.2.8, fixest 0.14.2, didimputation 0.5.1, glmnet 5.2, ggplot2 4.0.2, jsonlite 2.0.0, R.utils 2.13.0. Needs about 16 GB of memory. Bootstrap standard errors use fixed seeds, so they can differ from the paper in the third significant digit.
 
 ## Code
 
